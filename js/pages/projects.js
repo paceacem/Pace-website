@@ -2,6 +2,7 @@
  * PACE Website — Projects Page Module
  */
 import { fetchProjects } from '../data/projects.js';
+import { hasLink } from '../utils/helpers.js';
 
 export async function initProjectsPage() {
   const projectsGrid = document.getElementById("projectsGrid");
@@ -22,8 +23,7 @@ export async function initProjectsPage() {
         <div class="tech-tag-list">
           ${(proj.techStack || []).map(tech => `<span class="tech-tag">${tech}</span>`).join('')}
         </div>
-        <!-- TODO: wire up later to project details/repo -->
-        <a href="#" class="btn btn-text-link" aria-label="View details for ${proj.title}">Learn More &rarr;</a>
+        ${hasLink(proj.link) ? `<a href="${proj.link}" class="btn btn-text-link" target="_blank" rel="noopener noreferrer" aria-label="View details for ${proj.title}">Learn More &rarr;</a>` : ''}
       </div>
     `).join('');
   } catch (err) {

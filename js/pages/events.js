@@ -2,6 +2,7 @@
  * PACE Website — Events Page Module
  */
 import { fetchEvents } from '../data/events.js';
+import { hasLink } from '../utils/helpers.js';
 
 export async function initEventsPage() {
   const eventsListContainer = document.getElementById("eventsListContainer");
@@ -24,8 +25,7 @@ export async function initEventsPage() {
           </div>
           <h3 class="event-title">${evt.title}</h3>
           <p class="event-desc">${evt.description}</p>
-          <!-- TODO: wire up later to real event detail page -->
-          <a href="#" class="btn btn-text-link" aria-label="Learn more about ${evt.title}">Learn More &rarr;</a>
+          ${hasLink(evt.link) ? `<a href="${evt.link}" class="btn btn-text-link" target="_blank" rel="noopener noreferrer" aria-label="Learn more about ${evt.title}">Learn More &rarr;</a>` : ''}
         </div>
       </div>
     `).join('');

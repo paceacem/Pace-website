@@ -14,7 +14,7 @@ export const SITE_CONFIG = {
   socialLinks: {
     instagram: "https://www.instagram.com/pace_acem/",
     facebook: "https://www.facebook.com/",
-    github: "#" // Placeholder until org page exists
+    github: "https://github.com/paceacem"
   }
 };
 
