@@ -42,3 +42,21 @@
   font-size: 0.8rem;
   margin-top: 4px;
 }
+
+.form-status {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+.form-status[data-type="error"] {
+  color: var(--color-accent-red);
+}
+
+.form-status[data-type="success"] {
+  color: #1E7B3A;
+}

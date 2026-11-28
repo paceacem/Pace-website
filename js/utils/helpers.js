@@ -2,6 +2,11 @@
  * PACE Website — Utility Helpers
  */
 
+/** True when a data link is a real destination rather than a "#" placeholder. */
+export function hasLink(url) {
+  return typeof url === "string" && url.trim() !== "" && url.trim() !== "#";
+}
+
 export function getInitials(name) {
   if (!name) return "P";
   return name.split(" ").map(w => w[0]).join("").toUpperCase().slice(0, 2);

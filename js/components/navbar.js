@@ -7,18 +7,24 @@ export function initNavbar() {
   const navMenu = document.getElementById("navMenu");
 
   if (hamburgerBtn && navMenu) {
+    const closeMenu = () => {
+      hamburgerBtn.setAttribute("aria-expanded", "false");
+      navMenu.classList.remove("is-open");
+    };
+
     hamburgerBtn.addEventListener("click", () => {
       const isExpanded = hamburgerBtn.getAttribute("aria-expanded") === "true";
-      hamburgerBtn.setAttribute("aria-expanded", !isExpanded);
-      navMenu.classList.toggle("is-open");
+      hamburgerBtn.setAttribute("aria-expanded", String(!isExpanded));
+      navMenu.classList.toggle("is-open", !isExpanded);
     });
 
     // Close menu when clicking outside or on a link
     document.addEventListener("click", (e) => {
-      if (!navMenu.contains(e.target) && !hamburgerBtn.contains(e.target)) {
-        hamburgerBtn.setAttribute("aria-expanded", "false");
-        navMenu.classList.remove("is-open");
-      }
+      if (!navMenu.contains(e.target) && !hamburgerBtn.contains(e.target)) closeMenu();
+    });
+    navMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeMenu();
     });
   }
 
