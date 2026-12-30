@@ -5,6 +5,16 @@
   width: 100%;
 }
 
+.section {
+  padding: var(--space-2xl) 0;
+}
+
+.section-alt {
+  background-color: var(--color-bg-card);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
 .grid {
   display: grid;
   gap: var(--space-md);

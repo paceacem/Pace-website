@@ -49,16 +49,13 @@
           <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
           <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
           <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
-          <li class="nav-item"><a href="projects.html" class="nav-link">Projects</a></li>
-          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
           <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
         </ul>
       </nav>
 
       <!-- Nav CTA & Mobile Hamburger -->
       <div class="nav-actions">
-        <!-- Join PACE CTA (Links to membership process note) -->
-        <a href="about.html#membership" class="btn btn-sm btn-primary">Join PACE</a>
+        <a href="pages/join.html" class="btn btn-sm btn-primary">Join PACE</a>
         <button class="hamburger-menu" id="hamburgerBtn" aria-expanded="false" aria-controls="navMenu"
           aria-label="Toggle menu">
           <span class="bar"></span>
@@ -94,12 +91,12 @@
           <span class="section-tag">Dept. of Electronics &amp; Computer Engineering, ACEM</span>
           <h1 class="hero-title">Advancing Practical Engineering &amp; Innovation</h1>
           <p class="hero-subtitle">PACE is the student-led technical association of Advanced College of Engineering
-            &amp; Management, empowering future tech pioneers through hands-on workshops, project teams, and technical
+            &amp; Management, empowering future tech pioneers through hands-on workshops, student teams, and technical
             competitions.</p>
 
           <div class="hero-actions">
             <!-- Hero CTAs -->
-            <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+            <a href="#club-focus" class="btn btn-primary">Explore Our Focus</a>
             <a href="#members" class="btn btn-outline">Meet the Team</a>
           </div>
         </div>
@@ -159,7 +156,7 @@
             </p>
             <p class="about-body">
               Our mission is to provide hands-on learning opportunities by exploring practical implementation of topics
-              beyond the regular curriculum through workshops, projects, and technical competitions.
+              beyond the regular curriculum through workshops and technical competitions.
             </p>
 
             <!-- About Read More CTA -->
@@ -207,8 +204,6 @@
               <h3 class="event-title">Protobytes Hackathon (TBD)</h3>
               <p class="event-desc">Our flagship annual hackathon event. Students will collaborate in teams to
                 conceptualize and develop hardware/software prototypes solving local challenges.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
 
@@ -223,8 +218,6 @@
               <h3 class="event-title">Embedded Systems Workshop (TBD)</h3>
               <p class="event-desc">A hands-on technical boot camp focusing on microcontrollers (Arduino/ESP32), sensor
                 interfacing, circuit assembly on breadboards, and introductory IoT integration.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
 
@@ -239,8 +232,6 @@
               <h3 class="event-title">Git &amp; Collaborative Dev Seminar (TBD)</h3>
               <p class="event-desc">An interactive seminar on using Git for team project management. Learn basic command
                 lines, merge conflict resolutions, and effective open-source contribution workflows.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
         </div>
@@ -252,7 +243,22 @@
       </div>
     </section>
 
-    <!-- 5. Executive Members Preview Section -->
+    <!-- 5. Club Focus Section -->
+    <section id="club-focus" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Focus</span>
+          <h2 class="section-title">What PACE Builds On</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="feature-grid" id="clubFocusGrid">
+          <!-- Populated dynamically via js/pages/home.js with club focus content -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Executive Members Preview Section -->
     <section id="members" class="members-section">
       <div class="container">
         <div class="section-header">
@@ -271,7 +277,7 @@
       </div>
     </section>
 
-    <!-- 6. Static Membership Info CTA -->
+    <!-- 7. Static Membership Info CTA -->
     <section class="about-section" style="background-color: var(--color-white);">
       <div class="container">
         <div class="membership-note-card">
@@ -286,12 +292,12 @@
     </section>
   </main>
 
-  <!-- 7. Footer -->
+  <!-- 8. Footer -->
   <footer class="footer">
     <div class="container footer-container">
       <div class="footer-brand-section">
         <a href="index.html" class="footer-logo-wrapper" aria-label="PACE Home">
-          <img src="assets/logos/paceofficiallogo.png" alt="PACE Logo" class="footer-logo">
+          <img src="assets/logos/paceofficallogo.png" alt="PACE Logo" class="footer-logo">
           <div class="footer-logo-text">
             <span class="footer-logo-title">PACE</span>
             <span class="footer-logo-subtitle">ACEM</span>
@@ -307,8 +313,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="events.html">Events</a></li>
-          <li><a href="projects.html">Projects</a></li>
-          <li><a href="gallery.html">Gallery</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </div>
@@ -317,7 +321,7 @@
         <h4 class="footer-heading">Follow Us</h4>
         <div class="social-icons-wrapper">
           <!-- Facebook -->
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+          <a href="https://facebook.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
             aria-label="Facebook">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -334,8 +338,7 @@
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
             </svg>
           </a>
-          <!-- GitHub (Placeholder) -->
-          <a href="#" class="social-icon-btn" aria-label="GitHub (Placeholder)">
+          <a href="https://github.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path
@@ -351,12 +354,14 @@
       <div class="container footer-bottom-container">
         <p class="copyright-text">&copy; <span id="copyrightYear">2026</span> PACE, Dept. of ECE, ACEM. All Rights
           Reserved.</p>
-        <p class="credit-text">Developed with <span class="heart-icon">&hearts;</span> by PACE Members</p>
+        <p class="credit-text">Developed with <span class="heart-icon">&hearts;</span> by PACE Members</p> 
+
       </div>
     </div>
   </footer>
 
   <!-- Entry Script -->
+  <script src="js/data.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>
 

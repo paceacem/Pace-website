@@ -58,7 +58,22 @@
   <script src="../js/components.js"></script>
   <script>
     document.getElementById("pageHero").innerHTML = renderPageHero("Members", "The people behind PACE — leaders, builders, and mentors driving our community forward.");
+    document.getElementById("facultyGrid").innerHTML = PACE_DATA.facultyAdvisors
+      .map(person => renderProfileCard(person, true))
+      .join("");
+    document.getElementById("executiveGrid").innerHTML = PACE_DATA.members
+      .filter(person => person.category === "executive")
+      .map(person => renderProfileCard(person))
+      .join("");
+    document.getElementById("coreTeamGrid").innerHTML = PACE_DATA.members
+      .filter(person => person.group === "Core Team")
+      .map(person => renderProfileCard(person))
+      .join("");
+    document.getElementById("volunteersGrid").innerHTML = PACE_DATA.members
+      .filter(person => person.group === "Volunteers")
+      .map(person => renderProfileCard(person))
+      .join("");
   </script>
-  <script src="../js/main.js"></script>
+  <script type="module" src="../js/main.js"></script>
 </body>
 </html>

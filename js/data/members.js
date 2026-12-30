@@ -1,13 +1,14 @@
 /**
  * PACE Data Layer — Members Module
  */
-import { apiService } from '../services/api.js';
 
 export async function fetchMembers() {
-  return await apiService.getMembers();
+  const members = globalThis.PACE_DATA?.members;
+  if (!Array.isArray(members)) throw new Error('Member data has not been loaded');
+  return members;
 }
 
 export async function fetchExecutiveMembers() {
-  const members = await apiService.getMembers();
+  const members = await fetchMembers();
   return members.filter(m => m.category === 'executive');
 }

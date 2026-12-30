@@ -1,5 +1,5 @@
 .events-section {
-  padding: var(--space-3xl) 0;
+  padding: var(--space-2xl) 0;
   background-color: var(--color-bg);
   border-bottom: 1px solid var(--color-border);
 }

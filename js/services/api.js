@@ -7,17 +7,6 @@
 const DATA_BASE_PATH = "data";
 
 export const apiService = {
-  async getMembers() {
-    try {
-      const res = await fetch(`${DATA_BASE_PATH}/members.json`);
-      if (!res.ok) throw new Error("Failed to load members data");
-      return await res.json();
-    } catch (err) {
-      console.error("[apiService] getMembers error:", err);
-      return [];
-    }
-  },
-
   async getEvents() {
     try {
       const res = await fetch(`${DATA_BASE_PATH}/events.json`);
@@ -25,17 +14,6 @@ export const apiService = {
       return await res.json();
     } catch (err) {
       console.error("[apiService] getEvents error:", err);
-      return [];
-    }
-  },
-
-  async getProjects() {
-    try {
-      const res = await fetch(`${DATA_BASE_PATH}/projects.json`);
-      if (!res.ok) throw new Error("Failed to load projects data");
-      return await res.json();
-    } catch (err) {
-      console.error("[apiService] getProjects error:", err);
       return [];
     }
   },

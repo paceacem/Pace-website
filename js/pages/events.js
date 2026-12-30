@@ -24,8 +24,6 @@ export async function initEventsPage() {
           </div>
           <h3 class="event-title">${evt.title}</h3>
           <p class="event-desc">${evt.description}</p>
-          <!-- TODO: wire up later to real event detail page -->
-          <a href="#" class="btn btn-text-link" aria-label="Learn more about ${evt.title}">Learn More &rarr;</a>
         </div>
       </div>
     `).join('');
