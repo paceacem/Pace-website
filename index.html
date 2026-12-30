@@ -55,8 +55,7 @@
 
       <!-- Nav CTA & Mobile Hamburger -->
       <div class="nav-actions">
-        <!-- Join PACE CTA (Links to membership process note) -->
-        <!-- <a href="about.html#membership" class="btn btn-sm btn-primary">Join PACE</a> -->
+        <a href="pages/join.html" class="btn btn-sm btn-primary">Join PACE</a>
         <button class="hamburger-menu" id="hamburgerBtn" aria-expanded="false" aria-controls="navMenu"
           aria-label="Toggle menu">
           <span class="bar"></span>
@@ -174,6 +173,21 @@
             <div class="meta-item">
               <span class="meta-label">Affiliation</span>
               <span class="meta-value">Department of Computer and Electronics Engineering, ACEM</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Kalanki, Kathmandu</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Events Preview Section (3 Cards) -->
+    <section id="events" class="events-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Activities &amp; Milestones</span>
           <h2 class="section-title">Upcoming Club Events</h2>
           <div class="section-divider"></div>
         </div>
@@ -190,8 +204,6 @@
               <h3 class="event-title">Protobytes Hackathon (TBD)</h3>
               <p class="event-desc">Our flagship annual hackathon event. Students will collaborate in teams to
                 conceptualize and develop hardware/software prototypes solving local challenges.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
 
@@ -206,8 +218,6 @@
               <h3 class="event-title">Embedded Systems Workshop (TBD)</h3>
               <p class="event-desc">A hands-on technical boot camp focusing on microcontrollers (Arduino/ESP32), sensor
                 interfacing, circuit assembly on breadboards, and introductory IoT integration.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
 
@@ -222,8 +232,6 @@
               <h3 class="event-title">Git &amp; Collaborative Dev Seminar (TBD)</h3>
               <p class="event-desc">An interactive seminar on using Git for team project management. Learn basic command
                 lines, merge conflict resolutions, and effective open-source contribution workflows.</p>
-              <!-- TODO: wire up later -->
-              <a href="events.html" class="btn btn-text-link">Learn More &rarr;</a>
             </div>
           </div>
         </div>
@@ -244,7 +252,7 @@
           <div class="section-divider"></div>
         </div>
 
-        <div class="feature-grid" id="homeProjectsGrid">
+        <div class="feature-grid" id="clubFocusGrid">
           <!-- Populated dynamically via js/pages/home.js with club focus content -->
         </div>
       </div>
@@ -313,7 +321,7 @@
         <h4 class="footer-heading">Follow Us</h4>
         <div class="social-icons-wrapper">
           <!-- Facebook -->
-          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+          <a href="https://facebook.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
             aria-label="Facebook">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -330,8 +338,7 @@
               <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
             </svg>
           </a>
-          <!-- GitHub (Placeholder) -->
-          <a href="#" class="social-icon-btn" aria-label="GitHub (Placeholder)">
+          <a href="https://github.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
             <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
               stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path
@@ -354,6 +361,7 @@
   </footer>
 
   <!-- Entry Script -->
+  <script src="js/data.js"></script>
   <script type="module" src="js/main.js"></script>
 </body>
 

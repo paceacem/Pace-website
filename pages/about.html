@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="../css/styles.css">
 </head>
 
-<body data-page="home" data-base="">
+<body data-page="home" data-base="../">
 
   <div id="site-nav"></div>
 
@@ -147,7 +147,7 @@
           <h2 class="section-title">Club Focus</h2>
           <div class="section-divider"></div>
         </div>
-        <div class="cards-grid" id="homeProjectsGrid"></div>
+        <div class="cards-grid" id="clubFocusGrid"></div>
         <div class="section-cta reveal">
           <a href="#about" class="btn btn-outline">Read About PACE</a>
         </div>
@@ -186,7 +186,7 @@
             </div>
             <div class="info-block">
               <h3>Contact Details</h3>
-              <p>Email: <a href="mailto:info@acem.edu.np" class="contact-link">info@acem.edu.np</a></p>
+              <p>Email: <a href="mailto:pace@acem.edu.np" class="contact-link">pace@acem.edu.np</a></p>
             </div>
             <a href="contact.html" class="btn btn-outline">Full Contact Page</a>
           </div>
@@ -220,6 +220,13 @@
 
   <div id="site-footer"></div>
 
+  <script src="../js/data.js"></script>
+  <script src="../js/components.js"></script>
+  <script>
+    document.getElementById("leadershipGrid").innerHTML = PACE_DATA.leadership
+      .map(person => renderProfileCard(person, true))
+      .join("");
+  </script>
   <script type="module" src="../js/main.js"></script>
 </body>
 

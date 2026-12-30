@@ -51,6 +51,16 @@
   <script src="../js/components.js"></script>
   <script>
     document.getElementById("pageHero").innerHTML = renderPageHero("Events", "Hackathons, workshops, training, and competitions that bring our community together.");
+    const eventsGrid = document.getElementById("eventsPageGrid");
+    eventsGrid.innerHTML = PACE_DATA.events.map(renderEventCard).join("");
+
+    const eventFilters = document.querySelectorAll("[data-event-filter]");
+    eventFilters.forEach(button => button.addEventListener("click", () => {
+      eventFilters.forEach(filter => filter.classList.toggle("active", filter === button));
+      eventsGrid.querySelectorAll("[data-event-status]").forEach(card => {
+        card.hidden = button.dataset.eventFilter !== "all" && card.dataset.eventStatus !== button.dataset.eventFilter;
+      });
+    }));
   </script>
   <script type="module" src="../js/main.js"></script>
 </body>

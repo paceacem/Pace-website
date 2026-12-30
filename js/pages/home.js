@@ -25,7 +25,7 @@ export async function initHomePage() {
     `).join('');
   }
 
-  const clubPillarsGrid = document.getElementById("homeProjectsGrid");
+  const clubPillarsGrid = document.getElementById("clubFocusGrid");
   if (clubPillarsGrid) {
     const clubPillars = [
       { title: "Hands-on Learning", description: "Workshops and guided build sessions that turn theory into practical engineering skills." },

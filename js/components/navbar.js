@@ -27,13 +27,10 @@ export function initNavbar() {
   const navLinks = document.querySelectorAll(".nav-link");
 
   navLinks.forEach(link => {
-    const linkHref = link.getAttribute("href");
-    if (linkHref === currentPath || (currentPath === "index.html" && linkHref === "index.html")) {
-      link.classList.add("active");
-    } else if (linkHref !== "index.html" && currentPath.includes(linkHref)) {
-      link.classList.add("active");
-    } else {
-      link.classList.remove("active");
-    }
+    const linkHref = link.getAttribute("href") || "";
+    if (linkHref.startsWith("#")) return;
+
+    const targetPath = new URL(linkHref, window.location.href).pathname.split("/").pop() || "index.html";
+    link.classList.toggle("active", targetPath === currentPath);
   });
 }

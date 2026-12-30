@@ -3,7 +3,7 @@
  * Centralized content for future CMS / API migration
  */
 
-const PACE_DATA = {
+globalThis.PACE_DATA = {
   site: {
     name: "PACE",
     fullName: "Project Association for Computer and Electronics",
@@ -11,8 +11,8 @@ const PACE_DATA = {
     collegeShort: "ACEM",
     department: "Department of Computer and Electronics Engineering",
     location: "Kalanki, Kathmandu, Nepal",
-    email: "info@acem.edu.np",
-    phone: "+977-1-XXXXXXX",
+    email: "pace@acem.edu.np",
+    phone: "9741685837",
     established: "2000",
   },
 
@@ -69,49 +69,49 @@ const PACE_DATA = {
   ],
 
   leadership: [
-    { name: "Biraj Pandey", role: "President", photo: "", bio: "Leading PACE with a vision for practical engineering excellence and community growth.", linkedin: "#", github: "#", email: "" },
-    { name: "Thaneshwor Chaudhary", role: "Vice President", photo: "", bio: "Coordinating club operations and fostering collaboration across technical domains.", linkedin: "#", github: "#", email: "" },
-    { name: "Anushka Aryal", role: "Technical Lead", photo: "", bio: "Driving technical workshops, project mentorship, and hands-on learning initiatives.", linkedin: "#", github: "#", email: "" },
+    { name: "Biraj Pandey", role: "President", photo: "", bio: "Leading PACE with a vision for practical engineering excellence and community growth.", linkedin: "https://www.linkedin.com/company/paceacem/", github: "", email: "" },
+    { name: "Thaneshwor Chaudhary", role: "Vice President", photo: "", bio: "Coordinating club operations and fostering collaboration across technical domains.", linkedin: "https://www.linkedin.com/company/paceacem/", github: "", email: "" },
+    { name: "Anushka Aryal", role: "Technical Lead", photo: "", bio: "Driving technical workshops, project mentorship, and hands-on learning initiatives.", linkedin: "https://www.linkedin.com/company/paceacem/", github: "", email: "" },
   ],
 
   members: [
-    { name: "Biraj Pandey", role: "President", group: "Executive Committee", photo: "" },
-    { name: "Thaneshwor Chaudhary", role: "Vice-President", group: "Executive Committee", photo: "" },
-    { name: "Anushka Aryal", role: "Secretary", group: "Executive Committee", photo: "" },
-    { name: "Apekchhaya Bhattarai", role: "Joint Secretary", group: "Executive Committee", photo: "" },
-    { name: "Praphul Dahal", role: "Vice Secretary", group: "Executive Committee", photo: "" },
-    { name: "Aayusha Kunwor", role: "Treasurer", group: "Executive Committee", photo: "" },
-    { name: "Nistha Maharjan", role: "Member", group: "Core Team", photo: "" },
-    { name: "Prem Rai", role: "Member", group: "Core Team", photo: "" },
-    { name: "Kripa Shrestha", role: "Member", group: "Core Team", photo: "" },
-    { name: "Sandesh Bhatta", role: "Member", group: "Core Team", photo: "assets/member/sandesh.jpg" },
-    { name: "Santosh Kumar Tharu", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Aayush Paudel", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Dipansh Sunar", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Niraj Shah", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Suraj Joshi", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Abishma Lamichhane", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Ankita Adhikari", role: "Member", group: "Volunteers", photo: "" },
-    { name: "John Dhakal", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Kishor Kafle", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Krijal Tandukar", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Mohan Paudel", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Pranil Tandukar", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Prasubh Pokharel", role: "Member", group: "Volunteers", photo: "" },
-    { name: "Sakshyam Nepal", role: "Member", group: "Volunteers", photo: "" },
+    { id: 1, name: "Biraj Pandey", role: "President", category: "executive", group: "Executive Committee", photo: "assets/images/members/biraj-pandey.jpg", department: "Electronics & Computer Engineering" },
+    { id: 2, name: "Thaneshwor Chaudhary", role: "Vice-President", category: "executive", group: "Executive Committee", photo: "assets/images/members/thaneshwor-chaudhary.jpg", department: "Electronics & Computer Engineering" },
+    { id: 3, name: "Anushka Aryal", role: "Secretary", category: "executive", group: "Executive Committee", photo: "assets/images/members/anushka-aryal.jpg", department: "Electronics & Computer Engineering" },
+    { id: 4, name: "Apekchhaya Bhattarai", role: "Joint Secretary", category: "executive", group: "Executive Committee", photo: "assets/images/members/apekchhaya-bhattarai.jpg", department: "Electronics & Computer Engineering" },
+    { id: 5, name: "Praphul Dahal", role: "Vice Secretary", category: "executive", group: "Executive Committee", photo: "", department: "Electronics & Computer Engineering" },
+    { id: 6, name: "Aayusha Kunwor", role: "Treasurer", category: "executive", group: "Executive Committee", photo: "assets/images/members/aayusha-kunwor.jpg", department: "Electronics & Computer Engineering" },
+    { id: 7, name: "Nistha Maharjan", role: "Member", category: "member", group: "Core Team", photo: "assets/images/members/nistha-maharjan.jpg", department: "Electronics & Computer Engineering" },
+    { id: 8, name: "Prem Rai", role: "Member", category: "member", group: "Core Team", photo: "assets/images/members/prem-rai.jpg", department: "Electronics & Computer Engineering" },
+    { id: 9, name: "Kripa Shrestha", role: "Member", category: "member", group: "Core Team", photo: "assets/images/members/kripa-shrestha.jpg", department: "Electronics & Computer Engineering" },
+    { id: 10, name: "Sandesh Bhatta", role: "Member", category: "member", group: "Core Team", photo: "assets/images/members/sandesh-bhatta.jpg", department: "Electronics & Computer Engineering" },
+    { id: 11, name: "Santosh Kumar Tharu", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/santosh-kumar-tharu.jpg", department: "Electronics & Computer Engineering" },
+    { id: 12, name: "Aayush Paudel", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/aayush-paudel.jpg", department: "Electronics & Computer Engineering" },
+    { id: 13, name: "Dipansh Sunar", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/dipansh-sunar.jpg", department: "Electronics & Computer Engineering" },
+    { id: 14, name: "Niraj Shah", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/niraj-shah.jpg", department: "Electronics & Computer Engineering" },
+    { id: 15, name: "Suraj Joshi", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/suraj-joshi.jpg", department: "Electronics & Computer Engineering" },
+    { id: 16, name: "Abishma Lamichhane", role: "Member", category: "member", group: "Volunteers", photo: "", department: "Electronics & Computer Engineering" },
+    { id: 17, name: "Ankita Adhikari", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/ankita-adhikari.jpg", department: "Electronics & Computer Engineering" },
+    { id: 18, name: "John Dhakal", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/john-dhakal.jpg", department: "Electronics & Computer Engineering" },
+    { id: 19, name: "Kishor Kafle", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/kishor-kafle.jpg", department: "Electronics & Computer Engineering" },
+    { id: 20, name: "Krijal Tandukar", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/krijal-tandukar.jpg", department: "Electronics & Computer Engineering" },
+    { id: 21, name: "Mohan Paudel", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/mohan-paudel.jpg", department: "Electronics & Computer Engineering" },
+    { id: 22, name: "Pranil Tandukar", role: "Member", category: "member", group: "Volunteers", photo: "", department: "Electronics & Computer Engineering" },
+    { id: 23, name: "Prasubh Pokharel", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/prasubh-pokharel.jpg", department: "Electronics & Computer Engineering" },
+    { id: 24, name: "Sakshyam Nepal", role: "Member", category: "member", group: "Volunteers", photo: "assets/images/members/sakshyam-nepal.jpg", department: "Electronics & Computer Engineering" },
   ],
 
   facultyAdvisors: [
-    { name: "Faculty Advisor", role: "Department Advisor", photo: "", bio: "Mentoring PACE members and supporting technical initiatives within the department.", linkedin: "#", github: "", email: "info@acem.edu.np" },
+    { name: "Faculty Advisor", role: "Department Advisor", photo: "", bio: "Mentoring PACE members and supporting technical initiatives within the department.", linkedin: "https://www.linkedin.com/company/paceacem/", github: "", email: "pace@acem.edu.np" },
   ],
 
   resources: [
-    { title: "Embedded Systems Roadmap", type: "Roadmap", description: "Structured learning path from basics to advanced embedded builds.", link: "#" },
-    { title: "Git & GitHub Workshop Slides", type: "Slides", description: "Presentation materials from our collaborative development seminar.", link: "#" },
-    { title: "Arduino Starter Guide", type: "Documentation", description: "Beginner-friendly guide for microcontroller programming and prototyping.", link: "#" },
-    { title: "PACE GitHub Organization", type: "Repository", description: "Open-source code samples maintained by PACE members.", link: "https://github.com/" },
-    { title: "Competition Prep Materials", type: "Study Resources", description: "Notes and references for national technical festival preparation.", link: "#" },
-    { title: "Workshop Toolkits", type: "Downloads", description: "Software setups, libraries, and starter templates for workshops.", link: "#" },
+    { title: "Embedded Systems Roadmap", type: "Roadmap", description: "Structured learning path from basics to advanced embedded builds.", link: "" },
+    { title: "Git & GitHub Workshop Slides", type: "Slides", description: "Presentation materials from our collaborative development seminar.", link: "" },
+    { title: "Arduino Starter Guide", type: "Documentation", description: "Beginner-friendly guide for microcontroller programming and prototyping.", link: "" },
+    { title: "PACE GitHub Organization", type: "Repository", description: "Open-source code samples maintained by PACE members.", link: "https://github.com/paceacem" },
+    { title: "Competition Prep Materials", type: "Study Resources", description: "Notes and references for national technical festival preparation.", link: "" },
+    { title: "Workshop Toolkits", type: "Downloads", description: "Software setups, libraries, and starter templates for workshops.", link: "" },
   ],
 
   achievements: [
@@ -150,3 +150,7 @@ const PACE_DATA = {
     { question: "Can alumni stay connected?", answer: "Yes. We plan to expand our alumni network to connect graduates with current members for mentorship and opportunities." },
   ],
 };
+
+for (const leader of PACE_DATA.leadership) {
+  leader.photo = PACE_DATA.members.find(member => member.name === leader.name)?.photo ?? "";
+}

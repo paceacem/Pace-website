@@ -35,6 +35,11 @@ export const App = {
       case 'contact':
         await initContactPage();
         break;
+      case 'achievements':
+      case 'join':
+      case 'members':
+      case 'resources':
+        break;
       default:
         console.warn(`[App] Unknown page key: ${pageKey}`);
         break;

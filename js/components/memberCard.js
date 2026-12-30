@@ -4,12 +4,16 @@
 import { getInitials } from '../utils/helpers.js';
 
 export function renderMemberCard(member) {
-  const photoSrc = member.photo ? member.photo : 'assets/members/placeholder.png';
+  const photo = member.photo
+    ? `<img src="${member.photo}" alt="${member.name}" class="member-photo" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;">`
+    : '';
+  const initials = `<div class="member-image-placeholder"${member.photo ? ' hidden' : ''}>${getInitials(member.name)}</div>`;
 
   return `
     <div class="member-card">
       <div class="member-photo-wrap">
-        <img src="${photoSrc}" alt="${member.name}" class="member-photo" loading="lazy" onerror="this.onerror=null; this.src='assets/members/placeholder.png';">
+        ${photo}
+        ${initials}
       </div>
       <div class="member-details">
         <h4 class="member-name">${member.name}</h4>

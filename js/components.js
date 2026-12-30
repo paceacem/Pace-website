@@ -36,7 +36,7 @@ function renderNav(activePage = "home") {
     <header class="navbar-header" id="siteHeader">
       <div class="nav-container">
         <a href="${homeHref}" class="nav-brand" aria-label="PACE Home">
-          <img src="${base}assets/paceofficallogo.png" alt="PACE Logo" class="nav-logo">
+          <img src="${base}assets/logos/paceofficallogo.png" alt="PACE Logo" class="nav-logo">
           <div class="brand-text">
             <span class="brand-title">PACE</span>
             <span class="brand-subtitle">ACEM</span>
@@ -71,7 +71,7 @@ function renderFooter() {
       <div class="container footer-container">
         <div class="footer-brand-section">
           <a href="${base}index.html" class="footer-logo-wrapper" aria-label="PACE Home">
-            <img src="${base}assets/paceofficallogo.png" alt="PACE Logo" class="footer-logo">
+            <img src="${base}assets/logos/paceofficallogo.png" alt="PACE Logo" class="footer-logo">
             <div class="footer-logo-text">
               <span class="footer-logo-title">PACE</span>
               <span class="footer-logo-subtitle">ACEM</span>
@@ -92,15 +92,15 @@ function renderFooter() {
         </div>
         <div class="footer-social-section">
           <h4 class="footer-heading">Connect</h4>
-          <p class="footer-contact-line"><a href="mailto:info@acem.edu.np">info@acem.edu.np</a></p>
+          <p class="footer-contact-line"><a href="mailto:pace@acem.edu.np">pace@acem.edu.np</a></p>
           <div class="social-icons-wrapper">
-            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
+            <a href="https://facebook.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Facebook">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
             </a>
             <a href="https://www.instagram.com/pace_acem/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Instagram">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
             </a>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+            <a href="https://github.com/paceacem" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
             </a>
           </div>
@@ -152,28 +152,49 @@ function renderFocusCard(area) {
   `;
 }
 
-function renderEventCard(event, base) {
+function renderEventCard(event) {
   return `
-    <article class="event-card reveal">
+    <article class="event-card reveal" data-event-status="${event.status}">
       <div class="event-image-placeholder" aria-hidden="true">
-        <svg viewBox="0 0 400 200" fill="none"><rect width="400" height="200" fill="#EEF2FF"/><path d="M0 140 Q100 100 200 130 T400 120" stroke="#C7D2FE" stroke-width="2"/><circle cx="200" cy="90" r="24" fill="#6366F1" opacity="0.15"/><rect x="170" y="70" width="60" height="40" rx="6" fill="#6366F1" opacity="0.25"/></svg>
+        <svg viewBox="0 0 400 200" fill="none"><rect width="400" height="200" fill="var(--color-surface)"/><path d="M0 140 Q100 100 200 130 T400 120" stroke="var(--color-border)" stroke-width="2"/><circle cx="200" cy="90" r="24" fill="var(--color-secondary)" opacity="0.15"/><rect x="170" y="70" width="60" height="40" rx="6" fill="var(--color-secondary)" opacity="0.25"/></svg>
       </div>
       <div class="event-card-content">
+        <span class="event-status-tag">${event.status === "past" ? "Past Event" : "Upcoming"}</span>
         <div class="event-meta">
           <span class="event-date">${event.date}</span>
           <span class="event-location">${event.location}</span>
         </div>
         <h3 class="event-title">${event.title}</h3>
         <p class="event-desc">${event.description}</p>
-        <a href="${base}pages/events.html#${event.id}" class="btn btn-text-link">Learn More &rarr;</a>
       </div>
+    </article>
+  `;
+}
+
+function renderResourceCard(resource) {
+  return `
+    <article class="feature-card reveal">
+      <span class="badge badge-neutral">${resource.type}</span>
+      <h3 class="feature-card-title">${resource.title}</h3>
+      <p class="feature-card-text">${resource.description}</p>
+      ${resource.link ? `<a href="${resource.link}" target="_blank" rel="noopener noreferrer" class="btn btn-text-link">Open Resource &rarr;</a>` : ""}
+    </article>
+  `;
+}
+
+function renderAchievementCard(achievement) {
+  return `
+    <article class="feature-card reveal">
+      <span class="badge badge-neutral">${achievement.year}</span>
+      <h3 class="feature-card-title">${achievement.title}</h3>
+      <p class="feature-card-text">${achievement.description}</p>
     </article>
   `;
 }
 
 function renderProfileCard(person, showBio = false) {
   const photoHtml = person.photo
-    ? `<img src="${getBasePath()}${person.photo}" alt="${person.name}" class="profile-photo" loading="lazy">`
+    ? `<img src="${getBasePath()}${person.photo}" alt="${person.name}" class="profile-photo" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;"><div class="profile-avatar" hidden>${getInitials(person.name)}</div>`
     : `<div class="profile-avatar">${getInitials(person.name)}</div>`;
 
   return `
@@ -254,3 +275,5 @@ function showToast(message, type = "info") {
     setTimeout(() => toast.remove(), 300);
   }, 4000);
 }
+
+injectLayout(document.body.dataset.page || "home");

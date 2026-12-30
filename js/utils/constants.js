@@ -9,12 +9,12 @@ export const SITE_CONFIG = {
   college: "Advanced College of Engineering and Management (ACEM)",
   location: "Kalanki-14, Kathmandu, Nepal",
   foundedYear: 2018,
-  contactEmail: "info@acem.edu.np",
-  contactPhone: "+977-1-0000000", // Dummy placeholder
+  contactEmail: "pace@acem.edu.np",
+  contactPhone: "9741685837",
   socialLinks: {
     instagram: "https://www.instagram.com/pace_acem/",
-    facebook: "https://www.facebook.com/",
-    github: "#" // Placeholder until org page exists
+    facebook: "https://facebook.com/paceacem",
+    github: "https://github.com/paceacem"
   }
 };
 

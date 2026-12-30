@@ -25,3 +25,49 @@
 @import url('sections/events.css');
 @import url('sections/members.css');
 @import url('sections/contact.css');
+
+@media (max-width: 768px) {
+  .hero-section,
+  .about-section,
+  .events-section,
+  .members-section,
+  .contact-section,
+  .section {
+    padding-block: var(--space-xl);
+  }
+
+  .inner-page-hero {
+    padding-block: var(--space-lg);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-lg);
+  }
+
+  .contact-form-panel {
+    padding: var(--space-lg);
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section,
+  .about-section,
+  .events-section,
+  .members-section,
+  .contact-section,
+  .section {
+    padding-block: var(--space-lg);
+  }
+
+  .inner-page-hero {
+    padding-block: var(--space-md);
+  }
+
+  .section-header {
+    margin-bottom: var(--space-md);
+  }
+
+  .contact-form-panel {
+    padding: var(--space-md);
+  }
+}
