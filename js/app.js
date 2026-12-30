@@ -8,8 +8,6 @@ import { initFooter } from './components/footer.js';
 import { initHomePage } from './pages/home.js';
 import { initAboutPage } from './pages/about.js';
 import { initEventsPage } from './pages/events.js';
-import { initProjectsPage } from './pages/projects.js';
-import { initGalleryPage } from './pages/gallery.js';
 import { initContactPage } from './pages/contact.js';
 import { getCurrentPageKey } from './utils/helpers.js';
 
@@ -34,12 +32,6 @@ export const App = {
       case 'events':
         await initEventsPage();
         break;
-      case 'projects':
-        await initProjectsPage();
-        break;
-      case 'gallery':
-        await initGalleryPage();
-        break;
       case 'contact':
         await initContactPage();
         break;
@@ -57,7 +49,7 @@ function showLocalServerWarning() {
   const banner = document.createElement("div");
   banner.id = "pace-local-server-warning";
   banner.setAttribute("role", "status");
-  banner.textContent = "This site loads events and projects from JSON files. Run a local web server to see all dynamic content: python3 -m http.server 8000";
+  banner.textContent = "This site loads dynamic content from local files. Run a local web server to see all dynamic sections: python3 -m http.server 8000";
 
   Object.assign(banner.style, {
     position: "sticky",

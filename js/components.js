@@ -28,7 +28,6 @@ function renderNav(activePage = "home") {
     { id: "home", label: "Home", href: homeHref },
     { id: "about", label: "About", href: isHome ? "#about" : `${base}pages/about.html` },
     { id: "events", label: "Events", href: isHome ? "#events" : `${base}pages/events.html` },
-    { id: "projects", label: "Projects", href: isHome ? "#projects" : `${base}pages/projects.html` },
     { id: "members", label: "Members", href: isHome ? "#members" : `${base}pages/members.html` },
     { id: "contact", label: "Contact", href: isHome ? "#contact" : `${base}pages/contact.html` },
   ];
@@ -86,7 +85,6 @@ function renderFooter() {
             <li><a href="${base}index.html">Home</a></li>
             <li><a href="${base}pages/about.html">About</a></li>
             <li><a href="${base}pages/events.html">Events</a></li>
-            <li><a href="${base}pages/projects.html">Projects</a></li>
             <li><a href="${base}pages/members.html">Members</a></li>
             <li><a href="${base}pages/contact.html">Contact</a></li>
             <li><a href="${base}pages/join.html">Join PACE</a></li>
@@ -168,26 +166,6 @@ function renderEventCard(event, base) {
         <h3 class="event-title">${event.title}</h3>
         <p class="event-desc">${event.description}</p>
         <a href="${base}pages/events.html#${event.id}" class="btn btn-text-link">Learn More &rarr;</a>
-      </div>
-    </article>
-  `;
-}
-
-function renderProjectCard(project, base) {
-  const tags = project.technologies.map(t => `<span class="tag-chip">${t}</span>`).join("");
-  return `
-    <article class="project-card reveal">
-      <div class="project-image-placeholder" aria-hidden="true">
-        <svg viewBox="0 0 400 220" fill="none"><rect width="400" height="220" fill="#F0F9FF"/><rect x="60" y="50" width="280" height="120" rx="8" stroke="#0EA5E9" stroke-width="2" opacity="0.3"/><path d="M80 160 L160 100 L240 140 L320 80" stroke="#0284C7" stroke-width="2" opacity="0.4"/></svg>
-      </div>
-      <div class="project-card-content">
-        <div class="project-card-header">
-          <h3 class="project-title">${project.title}</h3>
-          <span class="badge badge-${project.status === "Completed" ? "success" : project.status === "In Progress" ? "info" : "neutral"}">${project.status}</span>
-        </div>
-        <div class="tag-list">${tags}</div>
-        <p class="project-desc">${project.description}</p>
-        <a href="${base}pages/projects.html#${project.id}" class="btn btn-text-link">View Project &rarr;</a>
       </div>
     </article>
   `;

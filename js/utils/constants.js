@@ -22,7 +22,5 @@ export const NAV_ITEMS = [
   { label: "Home", href: "index.html", key: "home" },
   { label: "About", href: "about.html", key: "about" },
   { label: "Events", href: "events.html", key: "events" },
-  { label: "Projects", href: "projects.html", key: "projects" },
-  { label: "Gallery", href: "gallery.html", key: "gallery" },
   { label: "Contact", href: "contact.html", key: "contact" }
 ];

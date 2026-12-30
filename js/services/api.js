@@ -29,17 +29,6 @@ export const apiService = {
     }
   },
 
-  async getProjects() {
-    try {
-      const res = await fetch(`${DATA_BASE_PATH}/projects.json`);
-      if (!res.ok) throw new Error("Failed to load projects data");
-      return await res.json();
-    } catch (err) {
-      console.error("[apiService] getProjects error:", err);
-      return [];
-    }
-  },
-
   async getNotices() {
     try {
       const res = await fetch(`${DATA_BASE_PATH}/notices.json`);
